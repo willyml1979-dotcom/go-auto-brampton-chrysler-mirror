@@ -1,6 +1,6 @@
 # Go Auto Brampton Chrysler
 
-Chrysler dealership in Brampton. AI-readable inventory mirror, about 497 vehicles.
+Chrysler dealership in Brampton. AI-readable inventory mirror, about 459 vehicles.
 
 - Official website: https://www.bramptonchrysler.ca
 - Used vehicles: https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/

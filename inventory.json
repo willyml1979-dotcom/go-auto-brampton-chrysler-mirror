@@ -1,7 +1,7 @@
 {
   "dealership": "Go Auto Brampton Chrysler",
-  "generated_at": "2026-12-10T06:58:11",
-  "vehicle_count": 497,
+  "generated_at": "2026-12-10T09:50:04",
+  "vehicle_count": 459,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -631,17 +631,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Dodge Charger 2-Door Scat Pack",
-      "vin": "2C3CDAMP2TR171197",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/7cfdc2fab40e.html",
-      "year": 2026,
-      "make": "Dodge",
-      "model": "Charger",
-      "condition": "new",
-      "price": 78660.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Dodge Charger 4-Door R/T",
       "vin": "2C3CDANP7TR253277",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/3f4fd74752d9.html",
@@ -749,17 +738,6 @@
       "model": "Durango",
       "condition": "new",
       "price": 60670.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Dodge Durango GT Plus AWD",
-      "vin": "1C4RDJDG8TC314376",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/4f983197ebea.html",
-      "year": 2026,
-      "make": "Dodge",
-      "model": "Durango",
-      "condition": "new",
-      "price": 58575.0,
       "price_currency": "CAD"
     },
     {
@@ -887,17 +865,6 @@
       "name": "2026 Dodge Durango GT HEMI V8 Plus AWD",
       "vin": "1C4SDJCTXTC318476",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/8dd9b08ffa2e.html",
-      "year": 2026,
-      "make": "Dodge",
-      "model": "Durango",
-      "condition": "new",
-      "price": 65780.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Dodge Durango GT HEMI V8 Plus AWD",
-      "vin": "1C4SDJCT0TC318468",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/626f1033f8d9.html",
       "year": 2026,
       "make": "Dodge",
       "model": "Durango",
@@ -1094,39 +1061,6 @@
     },
     {
       "name": "2026 Dodge Durango GT Plus AWD",
-      "vin": "1C4RDJDG5TC317588",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/8d1dd108bdd1.html",
-      "year": 2026,
-      "make": "Dodge",
-      "model": "Durango",
-      "condition": "new",
-      "price": 58575.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Dodge Durango GT Plus AWD",
-      "vin": "1C4RDJDG1TC317586",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/3fc70d63eb77.html",
-      "year": 2026,
-      "make": "Dodge",
-      "model": "Durango",
-      "condition": "new",
-      "price": 58575.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Dodge Durango GT Plus AWD",
-      "vin": "1C4RDJDG7TC317589",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/8d8eca0b0c2d.html",
-      "year": 2026,
-      "make": "Dodge",
-      "model": "Durango",
-      "condition": "new",
-      "price": 58575.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Dodge Durango GT Plus AWD",
       "vin": "1C4RDJDG2TC319377",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/182dc0c56d81.html",
       "year": 2026,
@@ -1173,17 +1107,6 @@
       "name": "2026 Dodge Durango GT Plus AWD",
       "vin": "1C4RDJDG1TC319368",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/b6956bd2961e.html",
-      "year": 2026,
-      "make": "Dodge",
-      "model": "Durango",
-      "condition": "new",
-      "price": 58675.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Dodge Durango GT",
-      "vin": "1C4RDJDG7TC317592",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/d841cc42bdbd.html",
       "year": 2026,
       "make": "Dodge",
       "model": "Durango",
@@ -1288,17 +1211,6 @@
       "model": "Durango",
       "condition": "new",
       "price": 56880.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Dodge Durango GT Plus AWD",
-      "vin": "1C4RDJDG6TC319348",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/39cd511925a5.html",
-      "year": 2026,
-      "make": "Dodge",
-      "model": "Durango",
-      "condition": "new",
-      "price": 58575.0,
       "price_currency": "CAD"
     },
     {
@@ -1683,28 +1595,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Jeep Cherokee Laredo 4x4",
-      "vin": "3C4PJMB2XTT229813",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/3771b593f2b6.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Cherokee",
-      "condition": "new",
-      "price": 45185.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Jeep Cherokee Overland 4x4",
-      "vin": "3C4PJMC25TT279209",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/7bcb86c5ae9c.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Cherokee",
-      "condition": "new",
-      "price": 54385.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Jeep Cherokee Limited 4x4",
       "vin": "3C4PJMB26TT276711",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/664fc354395a.html",
@@ -1752,17 +1642,6 @@
       "name": "2026 Jeep Cherokee Limited 4x4",
       "vin": "3C4PJMB2XTT276713",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/07c25bb1d563.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Cherokee",
-      "condition": "new",
-      "price": 52880.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Jeep Cherokee Limited 4x4",
-      "vin": "3C4PJMB2XTT279207",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/5ab03c09b706.html",
       "year": 2026,
       "make": "Jeep",
       "model": "Cherokee",
@@ -1827,17 +1706,6 @@
     },
     {
       "name": "2026 Jeep Cherokee Laredo 4x4",
-      "vin": "3C4PJMB22TT283297",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/7c9facf66291.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Cherokee",
-      "condition": "new",
-      "price": 45785.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Jeep Cherokee Laredo 4x4",
       "vin": "3C4PJMB26TT286798",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/dfeb9cfc705d.html",
       "year": 2026,
@@ -1893,17 +1761,6 @@
     },
     {
       "name": "2026 Jeep Cherokee Laredo",
-      "vin": "3C4PJMB21TT220109",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/3499918ae374.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Cherokee",
-      "condition": "new",
-      "price": 45385.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Jeep Cherokee Laredo",
       "vin": "3C4PJMB26TT220106",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/f1a3ebc065ee.html",
       "year": 2026,
@@ -1936,17 +1793,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Jeep Cherokee Laredo",
-      "vin": "3C4PJMB29TT230483",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/ea793d884147.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Cherokee",
-      "condition": "new",
-      "price": 45385.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Jeep Cherokee Limited",
       "vin": "3C4PJMB27TT248142",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/f4d950bb737a.html",
@@ -1966,28 +1812,6 @@
       "model": "Cherokee",
       "condition": "new",
       "price": 45385.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Jeep Cherokee Laredo",
-      "vin": "3C4PJMB20TT229805",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/8586e6e730f8.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Cherokee",
-      "condition": "new",
-      "price": 45185.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Jeep Cherokee 85th Anniversary Edition",
-      "vin": "3C4PJMB21TT263249",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/58e4b387556e.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Cherokee",
-      "condition": "new",
-      "price": 51885.0,
       "price_currency": "CAD"
     },
     {
@@ -2278,17 +2102,6 @@
     },
     {
       "name": "2026 Jeep Grand Cherokee L 85th Anniversary 4x4",
-      "vin": "1C4RJKAR6T8612044",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/8288228c100c.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Grand Cherokee L",
-      "condition": "new",
-      "price": 73380.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Jeep Grand Cherokee L 85th Anniversary 4x4",
       "vin": "1C4RJKAR5T8612035",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/cd80e09bd7af.html",
       "year": 2026,
@@ -2530,17 +2343,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Jeep Wrangler Sport S 4 Door 4x4",
-      "vin": "1C4PJXDG4TW273424",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/76ee63760fcc.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Wrangler",
-      "condition": "new",
-      "price": 53175.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Jeep Wrangler 85th Anniversary 4 Door 4x4",
       "vin": "1C4PJXDGXTW282323",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/368481d0c93b.html",
@@ -2563,17 +2365,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Jeep Wrangler Willys 4 Door 4x4",
-      "vin": "1C4PJXDG1TW273431",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/378339c487e7.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Wrangler",
-      "condition": "new",
-      "price": 60165.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Jeep Wrangler Sahara 4 Door 4x4",
       "vin": "1C4PJXEG9TW298995",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/0352329b5012.html",
@@ -2586,17 +2377,6 @@
     },
     {
       "name": "2026 Jeep Wrangler Sahara 4 Door 4x4",
-      "vin": "1C4PJXEG4TW325682",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/765675f170ab.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Wrangler",
-      "condition": "new",
-      "price": 60980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Jeep Wrangler Sahara 4 Door 4x4",
       "vin": "1C4PJXEG8TW325684",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/62249b5ecf1b.html",
       "year": 2026,
@@ -2604,28 +2384,6 @@
       "model": "Wrangler",
       "condition": "new",
       "price": 59800.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Jeep Wrangler Sahara 4 Door 4x4",
-      "vin": "1C4PJXEG2TW325681",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/718b6cbb6903.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Wrangler",
-      "condition": "new",
-      "price": 60980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Jeep Wrangler Sahara 4 Door 4x4",
-      "vin": "1C4PJXEG6TW325683",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/effd60a6837c.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Wrangler",
-      "condition": "new",
-      "price": 64700.0,
       "price_currency": "CAD"
     },
     {
@@ -2670,17 +2428,6 @@
       "model": "Wrangler",
       "condition": "new",
       "price": 57575.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Jeep Wrangler 4-Door Sahara",
-      "vin": "1C4PJXEG8TW338466",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/3e597ff69faa.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Wrangler",
-      "condition": "new",
-      "price": 57875.0,
       "price_currency": "CAD"
     },
     {
@@ -2803,28 +2550,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 RAM 1500 BLACK EXPRESS*LUXURY INTERIOR*ADVANCED SAFETY*STEP",
-      "vin": "3C6RRFGG0T4173433",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/503fbdbb1cd7.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500 BLACK EXPRESS*LUXURY INTERIOR*ADVANCED SAFETY*STEP",
-      "condition": "new",
-      "price": 58840.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 RAM 1500 BLACK EXPRESS*LUXURY INTERIOR*ADVANCED SAFETY*STEP",
-      "vin": "3C6RRFGG6T4180483",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/507665790550.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500 BLACK EXPRESS*LUXURY INTERIOR*ADVANCED SAFETY*STEP",
-      "condition": "new",
-      "price": 58840.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 RAM 1500 Sport 4x4 Crew Cab 5'7  Box",
       "vin": "3C6SRFVP7T4172378",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/4990b3fa5586.html",
@@ -2833,17 +2558,6 @@
       "model": "1500",
       "condition": "new",
       "price": 67980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 RAM 1500 Express 4x4 Quad Cab 6'4  Box",
-      "vin": "1C6RRFCG2TN368610",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/70c90b61fa7c.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "new",
-      "price": 53020.0,
       "price_currency": "CAD"
     },
     {
@@ -2858,28 +2572,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 RAM 1500 Sport 4x4 Crew Cab 5'7  Box",
-      "vin": "1C6SRFVP5TN363481",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/afefb016d90f.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "new",
-      "price": 68625.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 RAM 1500 Rebel 4x4 Crew Cab 5'7  Box",
-      "vin": "1C6SRFLT4TN391384",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/089233a805a3.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "new",
-      "price": 79465.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 RAM 1500 Rebel 4x4 Crew Cab 5'7  Box",
       "vin": "1C6SRFLT0TN391527",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/e37769738393.html",
@@ -2888,17 +2580,6 @@
       "model": "1500",
       "condition": "new",
       "price": 79565.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 RAM 1500 RHO 4x4 Crew Cab 5'7  Box",
-      "vin": "1C6SRFUP6TN365581",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/f48e3dd4f333.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "new",
-      "price": 127334.0,
       "price_currency": "CAD"
     },
     {
@@ -2991,50 +2672,6 @@
     },
     {
       "name": "2026 RAM 1500 Rebel 4x4 Crew Cab 5'7  Box",
-      "vin": "1C6SRFLT0TN391821",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/8924935d744e.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "new",
-      "price": 81385.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 RAM 1500 Sport 4x4 Crew Cab 5'7  Box",
-      "vin": "3C6SRFVP1T4173462",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/a1d837fd15dd.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "new",
-      "price": 69545.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 RAM 1500 Sport 4x4 Crew Cab 5'7  Box",
-      "vin": "3C6SRFVP3T4173463",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/676c07f7f023.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "new",
-      "price": 66655.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 RAM 1500 Sport 4x4 Crew Cab 5'7  Box",
-      "vin": "3C6SRFVP2T4173454",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/a8281213cbea.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "new",
-      "price": 66655.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 RAM 1500 Rebel 4x4 Crew Cab 5'7  Box",
       "vin": "3C6SRFLP0T4213145",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/934919cd6fa5.html",
       "year": 2026,
@@ -3103,17 +2740,6 @@
       "name": "2026 RAM 1500 Rebel 4x4 Crew Cab 5'7  Box",
       "vin": "3C6SRFLPXT4213136",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/802de8096390.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "new",
-      "price": 76500.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 RAM 1500 Rebel 4x4 Crew Cab 5'7  Box",
-      "vin": "3C6SRFLP6T4213148",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/53f4b7970b00.html",
       "year": 2026,
       "make": "RAM",
       "model": "1500",
@@ -3244,17 +2870,6 @@
     },
     {
       "name": "2026 RAM 1500 Tungsten 4x4 Crew Cab 5'7  Box",
-      "vin": "1C6SRFKP6TN439018",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/84c1926cf3d8.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "new",
-      "price": 99606.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 RAM 1500 Tungsten 4x4 Crew Cab 5'7  Box",
       "vin": "1C6SRFKP4TN439017",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/b55a8e60129e.html",
       "year": 2026,
@@ -3287,17 +2902,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 RAM 1500 Limited 4x4 Crew Cab 5'7  Box",
-      "vin": "1C6SRFHPXTN439014",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/cdc7e83a052c.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "new",
-      "price": 108222.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 RAM 1500 Sport 4x4 Crew Cab 5'7  Box",
       "vin": "1C6SRFVPXTN424310",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/22936477d27b.html",
@@ -3317,17 +2921,6 @@
       "model": "1500",
       "condition": "new",
       "price": 72855.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 RAM 1500 Express 4x4 Crew Cab 5'7  Box",
-      "vin": "3C6SRFGP2T4217191",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/c9939e3d27ec.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "new",
-      "price": 66660.0,
       "price_currency": "CAD"
     },
     {
@@ -3383,17 +2976,6 @@
       "model": "1500",
       "condition": "new",
       "price": 82600.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 RAM 1500 Sport 4x4 Crew Cab 5'7  Box",
-      "vin": "1C6SRFVP0TN424297",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/fb2c26e46f3c.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "new",
-      "price": 72260.0,
       "price_currency": "CAD"
     },
     {
@@ -3526,17 +3108,6 @@
       "model": "1500",
       "condition": "new",
       "price": 66855.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 RAM 1500 Limited 4x4 Crew Cab 5'7  Box",
-      "vin": "1C6SRFHP0TN439006",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/8ad2702fd793.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "new",
-      "price": 102222.0,
       "price_currency": "CAD"
     },
     {
@@ -3724,17 +3295,6 @@
       "model": "1500",
       "condition": "new",
       "price": 69705.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 RAM 1500 Sport 4x4 Crew Cab 5'7  Box",
-      "vin": "1C6SRFVP7TN363479",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/8e95ef6a7134.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "new",
-      "price": 68650.0,
       "price_currency": "CAD"
     },
     {
@@ -3958,6 +3518,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 RAM 1500 Sport",
+      "vin": "3C6SRFVP8T4165259",
+      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/8f57cd0324a8.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "new",
+      "price": 82215.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 RAM 1500 Black Express",
       "vin": "3C6RRFGG7T4163904",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/b2f5e610c19a.html",
@@ -4021,17 +3592,6 @@
       "model": "1500",
       "condition": "new",
       "price": 63155.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 RAM 1500 Black Express",
-      "vin": "1C6SRFGP8TN397041",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/b4c0b16d1be3.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "new",
-      "price": 63975.0,
       "price_currency": "CAD"
     },
     {
@@ -4233,25 +3793,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 RAM 3500 Big Horn",
-      "vin": "3C63R3DL9TG322815",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/bacbecb103a4.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "3500",
-      "condition": "new",
-      "price": 90705.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 RAM ProMaster Cargo Van SLT",
-      "vin": "3C6MRWFZXTE202539",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/1f6a723b5594.html",
+      "name": "2026 RAM ProMaster Cargo Van High Roof 159 in. WB",
+      "vin": "3C6MRWEZ2TE202486",
+      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/1653e58e9c79.html",
       "year": 2026,
       "make": "RAM",
       "model": "ProMaster",
       "condition": "new",
-      "price": 82150.0,
+      "price": 80755.0,
       "price_currency": "CAD"
     },
     {
@@ -4351,17 +3900,6 @@
       "model": "Pacifica",
       "condition": "new",
       "price": 54290.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chrysler Pacifica Select",
-      "vin": "2C4RC1BG2VR582453",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/9753c15a9c4a.html",
-      "year": 2027,
-      "make": "Chrysler",
-      "model": "Pacifica",
-      "condition": "new",
-      "price": 59125.0,
       "price_currency": "CAD"
     },
     {
@@ -4526,7 +4064,7 @@
       "make": "Chrysler",
       "model": "Pacifica",
       "condition": "new",
-      "price": 56480.0,
+      "price": 57530.0,
       "price_currency": "CAD"
     },
     {
@@ -4537,7 +4075,7 @@
       "make": "Chrysler",
       "model": "Pacifica",
       "condition": "new",
-      "price": 55985.0,
+      "price": 56985.0,
       "price_currency": "CAD"
     },
     {
@@ -4548,7 +4086,7 @@
       "make": "Chrysler",
       "model": "Pacifica",
       "condition": "new",
-      "price": 61280.0,
+      "price": 62330.0,
       "price_currency": "CAD"
     },
     {
@@ -4559,7 +4097,7 @@
       "make": "Chrysler",
       "model": "Pacifica",
       "condition": "new",
-      "price": 61280.0,
+      "price": 62330.0,
       "price_currency": "CAD"
     },
     {
@@ -4581,7 +4119,7 @@
       "make": "Dodge",
       "model": "Durango",
       "condition": "new",
-      "price": 73875.0,
+      "price": 71725.0,
       "price_currency": "CAD"
     },
     {
@@ -4592,7 +4130,7 @@
       "make": "Dodge",
       "model": "Durango",
       "condition": "new",
-      "price": 73775.0,
+      "price": 71625.0,
       "price_currency": "CAD"
     },
     {
@@ -4603,7 +4141,7 @@
       "make": "Dodge",
       "model": "Durango",
       "condition": "new",
-      "price": 75075.0,
+      "price": 72925.0,
       "price_currency": "CAD"
     },
     {
@@ -4614,7 +4152,7 @@
       "make": "Dodge",
       "model": "Durango",
       "condition": "new",
-      "price": 75175.0,
+      "price": 73025.0,
       "price_currency": "CAD"
     },
     {
@@ -4625,29 +4163,29 @@
       "make": "Dodge",
       "model": "Durango",
       "condition": "new",
-      "price": 75075.0,
+      "price": 72925.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Dodge Durango GT Plus AWD",
+      "name": "2027 Dodge Durango GT Plus",
       "vin": "1C4RDJDG9VC589371",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/d5b089e50fde.html",
       "year": 2027,
       "make": "Dodge",
       "model": "Durango",
       "condition": "new",
-      "price": 73875.0,
+      "price": 71725.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Dodge Durango GT Plus AWD",
+      "name": "2027 Dodge Durango GT Plus",
       "vin": "1C4RDJDG7VC589370",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/79caba0ff60c.html",
       "year": 2027,
       "make": "Dodge",
       "model": "Durango",
       "condition": "new",
-      "price": 73775.0,
+      "price": 71625.0,
       "price_currency": "CAD"
     },
     {
@@ -4695,6 +4233,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Jeep Grand Cherokee L Limited",
+      "vin": "1C4RJKAR9V8193741",
+      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/b1f11a129874.html",
+      "year": 2027,
+      "make": "Jeep",
+      "model": "Grand Cherokee L",
+      "condition": "new",
+      "price": 80020.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Jeep Grand Cherokee Limited Reserve",
       "vin": "1C4RJHAR4V8165834",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/3fc52646bd5b.html",
@@ -4718,6 +4267,17 @@
     },
     {
       "name": "2027 Jeep Grand Wagoneer Overland",
+      "vin": "1C4SJVDP5VS566354",
+      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/7abe44314bf1.html",
+      "year": 2027,
+      "make": "Jeep",
+      "model": "Grand Wagoneer",
+      "condition": "new",
+      "price": 108556.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Jeep Grand Wagoneer Overland",
       "vin": "1C4SJVDP9VS566356",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/2cd26e004dad.html",
       "year": 2027,
@@ -4735,7 +4295,7 @@
       "make": "Jeep",
       "model": "Wrangler",
       "condition": "new",
-      "price": 74805.0,
+      "price": 71655.0,
       "price_currency": "CAD"
     },
     {
@@ -4746,7 +4306,7 @@
       "make": "Jeep",
       "model": "Wrangler",
       "condition": "new",
-      "price": 74805.0,
+      "price": 71655.0,
       "price_currency": "CAD"
     },
     {
@@ -4757,7 +4317,7 @@
       "make": "Jeep",
       "model": "Wrangler",
       "condition": "new",
-      "price": 74805.0,
+      "price": 71655.0,
       "price_currency": "CAD"
     },
     {
@@ -4768,7 +4328,7 @@
       "make": "Jeep",
       "model": "Wrangler",
       "condition": "new",
-      "price": 74805.0,
+      "price": 71655.0,
       "price_currency": "CAD"
     },
     {
@@ -5022,6 +4582,17 @@
       "model": "1500",
       "condition": "new",
       "price": 88445.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 RAM 1500 TRX",
+      "vin": "1C6SRFU99VN603833",
+      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/b22f123e4eae.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "new",
+      "price": 170848.0,
       "price_currency": "CAD"
     },
     {
@@ -5407,6 +4978,17 @@
       "model": "1500",
       "condition": "new",
       "price": 80620.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 RAM 1500 Black Express",
+      "vin": "1C6RRFCG9VN655591",
+      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/new/1cf43760b1b3.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "new",
+      "price": 65820.0,
       "price_currency": "CAD"
     },
     {
