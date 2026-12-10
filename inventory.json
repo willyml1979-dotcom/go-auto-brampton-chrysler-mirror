@@ -1,7 +1,7 @@
 {
   "dealership": "Go Auto Brampton Chrysler",
-  "generated_at": "2026-11-18T16:33:26",
-  "vehicle_count": 510,
+  "generated_at": "2026-12-10T06:58:11",
+  "vehicle_count": 497,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -13,40 +13,7 @@
       "make": "Nissan",
       "model": "Sentra SV *ALLOY WHEELS*HTD SEATS*CRUISE CONTROL*",
       "condition": "used",
-      "price": 10588.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 RAM 1500 HEMI, SXT Appearance group",
-      "vin": "1C6SRFGT3KN834150",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/50a781c84b2f.html",
-      "year": 2019,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "used",
-      "price": 23588.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Ford Explorer XLT",
-      "vin": "1FMSK8DH3LGD07705",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/757c940ccb7f.html",
-      "year": 2020,
-      "make": "Ford",
-      "model": "Explorer",
-      "condition": "used",
-      "price": 24188.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Mercedes-Benz C-Class Sedan C 300 *NAVI*HEATED STS*DUAL ZONE CLIMATE*",
-      "vin": "55SWF8EB0LU334017",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/1111ea09a39d.html",
-      "year": 2020,
-      "make": "Mercedes-Benz",
-      "model": "C-Class Sedan C 300 *NAVI*HEATED STS*DUAL ZONE CLIMATE*",
-      "condition": "used",
-      "price": 19088.0,
+      "price": 8988.0,
       "price_currency": "CAD"
     },
     {
@@ -79,7 +46,7 @@
       "make": "Jeep",
       "model": "Cherokee Trailhawk Elite *NAVI*BLND SPT*ACC*LANE KEEP*",
       "condition": "used",
-      "price": 21188.0,
+      "price": 18888.0,
       "price_currency": "CAD"
     },
     {
@@ -94,6 +61,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2021 Mazda CX-30 GT *NAVI*SUNROOF*BOSE AUD*BLIND SPT*HTD STS*",
+      "vin": "3MVDMBDL1MM207553",
+      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/42ec876f2795.html",
+      "year": 2021,
+      "make": "Mazda",
+      "model": "CX-30 GT *NAVI*SUNROOF*BOSE AUD*BLIND SPT*HTD STS*",
+      "condition": "used",
+      "price": 20488.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2021 RAM 1500 Classic Crew Cab Warlock *PROX ENTRY*NAVI*PARK SENSE*",
       "vin": "1C6RR7LGXMS593169",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/5c1c96017f3e.html",
@@ -101,7 +79,18 @@
       "make": "RAM",
       "model": "1500 Classic",
       "condition": "used",
-      "price": 29188.0,
+      "price": 26788.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 RAM 1500 Classic Crew Cab V8 HEMI, SUB ZERO PKG HTD SEATS",
+      "vin": "3C6RR7KT3MG599482",
+      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/8442090f53ea.html",
+      "year": 2021,
+      "make": "RAM",
+      "model": "1500 Classic",
+      "condition": "used",
+      "price": 28688.0,
       "price_currency": "CAD"
     },
     {
@@ -112,7 +101,7 @@
       "make": "Toyota",
       "model": "RAV4",
       "condition": "used",
-      "price": 31888.0,
+      "price": 31188.0,
       "price_currency": "CAD"
     },
     {
@@ -134,7 +123,7 @@
       "make": "Honda",
       "model": "HR-V Touring *SUNROOF*HTD SEATS*ACC*LANE KEEP*",
       "condition": "used",
-      "price": 29588.0,
+      "price": 28888.0,
       "price_currency": "CAD"
     },
     {
@@ -149,14 +138,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Dodge Charger GT",
-      "vin": "2C3CDXMG1PH567250",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/8cee58385316.html",
+      "name": "2023 Dodge Durango R/T HEMI BLACKTOP PKG LEATHER POWER SUNROOF",
+      "vin": "1C4SDJCT0PC639884",
+      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/23d07daa44a8.html",
       "year": 2023,
       "make": "Dodge",
-      "model": "Charger",
+      "model": "Durango",
       "condition": "used",
-      "price": 38888.0,
+      "price": 43888.0,
       "price_currency": "CAD"
     },
     {
@@ -171,50 +160,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Jeep Compass Limited *PANOROOF*BLIND SPT*LANE KEEP*HTD SEATS*",
-      "vin": "3C4NJDCN9PT514864",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/440f7af64485.html",
-      "year": 2023,
-      "make": "Jeep",
-      "model": "Compass Limited *PANOROOF*BLIND SPT*LANE KEEP*HTD SEATS*",
-      "condition": "used",
-      "price": 29388.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Jeep Grand Cherokee L Summit Reserve*NIGHT VIZ*ACC*AIR SUS*PANO ROOF*",
-      "vin": "1C4RJKET1P8707817",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/2385e13a2f9c.html",
-      "year": 2023,
-      "make": "Jeep",
-      "model": "Grand Cherokee L Summit Reserve*NIGHT VIZ*ACC*AIR SUS*PANO ROOF*",
-      "condition": "used",
-      "price": 50888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Jeep Grand Cherokee L Altitude *ACC*LANE MNGMT*HTD SEATS*PROX ENTRY*",
-      "vin": "1C4RJKAG3P8846629",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/7d5905dcbd3b.html",
-      "year": 2023,
-      "make": "Jeep",
-      "model": "Grand Cherokee L Altitude *ACC*LANE MNGMT*HTD SEATS*PROX ENTRY*",
-      "condition": "used",
-      "price": 34888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Jeep Grand Cherokee L Limited *7PASS*PANO RF*ACC*BLIND SPT*HTD STS*",
-      "vin": "1C4RJKBG9P8885983",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/6d4eeab713c5.html",
-      "year": 2023,
-      "make": "Jeep",
-      "model": "Grand Cherokee L Limited *7PASS*PANO RF*ACC*BLIND SPT*HTD STS*",
-      "condition": "used",
-      "price": 38988.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Jeep Grand Cherokee Laredo *ACC*WIRELESS CHRG*BLIND SPT*HTD STS",
       "vin": "1C4RJHAG2P8708972",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/0ee85347ea9d.html",
@@ -222,7 +167,18 @@
       "make": "Jeep",
       "model": "Grand Cherokee Laredo *ACC*WIRELESS CHRG*BLIND SPT*HTD STS",
       "condition": "used",
-      "price": 30888.0,
+      "price": 29788.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Jeep Wrangler 4xe Rubicon 4XE *ALPINE AUDIO*TRAILER TOW PKG*PARK SENSE*",
+      "vin": "1C4JJXR6XPW573335",
+      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/7e1fbf63fde2.html",
+      "year": 2023,
+      "make": "Jeep",
+      "model": "Wrangler 4xe Rubicon 4XE *ALPINE AUDIO*TRAILER TOW PKG*PARK SENSE*",
+      "condition": "used",
+      "price": 40688.0,
       "price_currency": "CAD"
     },
     {
@@ -234,39 +190,6 @@
       "model": "Wrangler Sahara *DUAL ZONE CLIM*REMOTE STRT*HTD SEATS",
       "condition": "used",
       "price": 33688.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Jeep Wrangler High Altitude 4 Door 4x4 *BLIND SPT*ALPINE AUDIO*",
-      "vin": "1C4HJXEN2PW506840",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/dace2d144bc5.html",
-      "year": 2023,
-      "make": "Jeep",
-      "model": "Wrangler High Altitude 4 Door 4x4 *BLIND SPT*ALPINE AUDIO*",
-      "condition": "used",
-      "price": 37188.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Jeep Wrangler Rubicon*MANUAL*KEYLESS ENTRY*HTD STS*DUAL ZNE CLIM",
-      "vin": "1C4HJXFG9PW694157",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/acf1a3026958.html",
-      "year": 2023,
-      "make": "Jeep",
-      "model": "Wrangler Rubicon*MANUAL*KEYLESS ENTRY*HTD STS*DUAL ZNE CLIM",
-      "condition": "used",
-      "price": 40888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Jeep Wrangler Sahara *ALPINE AUDIO*PROXIMITY ENTRY*DUAL ZONE CLI",
-      "vin": "1C4HJXEG5PW653025",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/5cf355d72afd.html",
-      "year": 2023,
-      "make": "Jeep",
-      "model": "Wrangler Sahara *ALPINE AUDIO*PROXIMITY ENTRY*DUAL ZONE CLI",
-      "condition": "used",
-      "price": 39488.0,
       "price_currency": "CAD"
     },
     {
@@ -303,17 +226,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Mercedes-Benz GLC GLC 300 *AMG PKG*PANOROOF*AMBIENT LIGHT*",
-      "vin": "W1NKM4HB0PF039035",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/efc2855a38c8.html",
-      "year": 2023,
-      "make": "Mercedes-Benz",
-      "model": "GLC",
-      "condition": "used",
-      "price": 47188.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 RAM 1500 Classic Crew Cab Express *HEMI*PROX ENTRY*PARK SENSE*DUAL ZN CLIM*",
       "vin": "3C6RR7KT7PG667321",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/42e102fe1102.html",
@@ -322,28 +234,6 @@
       "model": "1500 Classic Crew Cab Express *HEMI*PROX ENTRY*PARK SENSE*DUAL ZN CLIM*",
       "condition": "used",
       "price": 39388.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 RAM 1500 Rebel *ACC*H/K AUDIO*LANE KEEP*RMT STRT*HTD SEATS",
-      "vin": "1C6SRFLT4PN694266",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/d3fcc4c0ca09.html",
-      "year": 2023,
-      "make": "RAM",
-      "model": "1500 Rebel *ACC*H/K AUDIO*LANE KEEP*RMT STRT*HTD SEATS",
-      "condition": "used",
-      "price": 51888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Tesla Model Y Long Range",
-      "vin": "7SAYGDEE0PF773284",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/6d01ca060977.html",
-      "year": 2023,
-      "make": "Tesla",
-      "model": "Model Y",
-      "condition": "used",
-      "price": 43888.0,
       "price_currency": "CAD"
     },
     {
@@ -365,29 +255,7 @@
       "make": "Toyota",
       "model": "Corolla",
       "condition": "used",
-      "price": 22688.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Chevrolet Trax 2RS *ACC*PARK ASSIST*BLIND SPT*HTD SEATS*LANE KEEP",
-      "vin": "KL77LJE28RC228570",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/00ee3a9b76eb.html",
-      "year": 2024,
-      "make": "Chevrolet",
-      "model": "Trax 2RS *ACC*PARK ASSIST*BLIND SPT*HTD SEATS*LANE KEEP",
-      "condition": "used",
-      "price": 23888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Dodge Charger Daytona Scat Pack *STAGE 2*PANO ROOF*ACC*AMBIENT LIT*",
-      "vin": "2C3CDBCKXRR205875",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/4e620ba3a8cf.html",
-      "year": 2024,
-      "make": "Dodge",
-      "model": "Charger Daytona Scat Pack *STAGE 2*PANO ROOF*ACC*AMBIENT LIT*",
-      "condition": "used",
-      "price": 49888.0,
+      "price": 21888.0,
       "price_currency": "CAD"
     },
     {
@@ -402,17 +270,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Hyundai Santa Cruz Ultimate *ACC*BLIND SPT*NAVI*SUNROOF*HTD SEATS*",
-      "vin": "5NTJEDDF8RH126488",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/919e1d059516.html",
-      "year": 2024,
-      "make": "Hyundai",
-      "model": "Santa Cruz Ultimate *ACC*BLIND SPT*NAVI*SUNROOF*HTD SEATS*",
-      "condition": "used",
-      "price": 37188.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Jeep Compass Limited *BLIND SPT*LANE KEEP*HTD STS*DUAL ZN CLIMA",
       "vin": "3C4NJDCN7RT160703",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/14e3d0b050b4.html",
@@ -421,17 +278,6 @@
       "model": "Compass Limited *BLIND SPT*LANE KEEP*HTD STS*DUAL ZN CLIMA",
       "condition": "used",
       "price": 29988.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Jeep Compass Altitude *NAVI*LANE MNGMT*HTD STS*HTD STEERING*",
-      "vin": "3C4NJDFN9RT580278",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/8101f72d04dc.html",
-      "year": 2024,
-      "make": "Jeep",
-      "model": "Compass Altitude *NAVI*LANE MNGMT*HTD STS*HTD STEERING*",
-      "condition": "used",
-      "price": 28688.0,
       "price_currency": "CAD"
     },
     {
@@ -453,7 +299,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee L Limited *ACC*BLIND SPT*HTD SEATS*PARK SENSE*",
       "condition": "used",
-      "price": 39888.0,
+      "price": 39588.0,
       "price_currency": "CAD"
     },
     {
@@ -464,18 +310,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee Limited* ACC*BLIND SPT*RMT STRT*LANE MNGMT*",
       "condition": "used",
-      "price": 41088.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Jeep Wrangler Sahara *ACC*KEYLESS ENTRY*BLIND SPT*REMOTE STRT",
-      "vin": "1C4PJXEG0RW272956",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/d738c5a822d2.html",
-      "year": 2024,
-      "make": "Jeep",
-      "model": "Wrangler Sahara *ACC*KEYLESS ENTRY*BLIND SPT*REMOTE STRT",
-      "condition": "used",
-      "price": 45488.0,
+      "price": 40788.0,
       "price_currency": "CAD"
     },
     {
@@ -486,7 +321,7 @@
       "make": "Mercedes-Benz",
       "model": "GLA GLA 250 *NAVI*SUNRF*AMBIENT LIT*BLIND SPT* HTD STS",
       "condition": "used",
-      "price": 34388.0,
+      "price": 33788.0,
       "price_currency": "CAD"
     },
     {
@@ -501,14 +336,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Toyota RAV4 XLE *ACC*BLIND SPT*LANE ASSIST*HEATED STS*",
-      "vin": "2T3R1RFVXRC396928",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/fa1781c24a8e.html",
+      "name": "2024 Subaru WRX MANUAL TRANS, 4 CYL",
+      "vin": "JF1VBAB68R9811440",
+      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/bcad990565b6.html",
       "year": 2024,
-      "make": "Toyota",
-      "model": "RAV4 XLE *ACC*BLIND SPT*LANE ASSIST*HEATED STS*",
+      "make": "Subaru",
+      "model": "WRX",
       "condition": "used",
-      "price": 37388.0,
+      "price": 30188.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Volkswagen Jetta Sedan Highline, PANO ROOF, 4 CYL, ALLOY WHEELS, HTD SEATS",
+      "vin": "3VWGM7BU3RM019323",
+      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/bc54432d0730.html",
+      "year": 2024,
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "condition": "used",
+      "price": 22588.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Chevrolet Trax 2RS, BLIND SPOT, ACTICE CRUISE",
+      "vin": "KL77LJE21SC098962",
+      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/7ca776e31011.html",
+      "year": 2025,
+      "make": "Chevrolet",
+      "model": "Trax",
+      "condition": "used",
+      "price": 26188.0,
       "price_currency": "CAD"
     },
     {
@@ -523,14 +380,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Fiat 500e (RED) Edition *NAVI*PROX ENTRY*LANE KEEP*PRK SENSE",
-      "vin": "ZFAFFAA45SX240520",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/5c522b78f362.html",
+      "name": "2025 Dodge Durango GT Plus, V6M LEATHER, SUNROOF",
+      "vin": "1C4RDJDG0SC558974",
+      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/6ecdaa3b8202.html",
       "year": 2025,
-      "make": "Fiat",
-      "model": "500e (RED) Edition *NAVI*PROX ENTRY*LANE KEEP*PRK SENSE",
+      "make": "Dodge",
+      "model": "Durango",
       "condition": "used",
-      "price": 26888.0,
+      "price": 49588.0,
       "price_currency": "CAD"
     },
     {
@@ -545,17 +402,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Hyundai Sonata N Line Ultimate*PANO ROOF*BOSE AUDIO*ACC*BLIND SPT",
-      "vin": "KMHL54JC8SA437963",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/98c98b65556b.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Sonata N Line Ultimate*PANO ROOF*BOSE AUDIO*ACC*BLIND SPT",
-      "condition": "used",
-      "price": 28888.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Jeep Grand Cherokee Summit *DEMO*",
       "vin": "1C4RJHEG2S8727363",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/5c67a4b7a439.html",
@@ -564,6 +410,17 @@
       "model": "Grand Cherokee",
       "condition": "used",
       "price": 67888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Jeep Grand Cherokee V6 PANOROOF, LEATHER, TECH PKG",
+      "vin": "1C4RJHEG9S8640561",
+      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/772d30ac4078.html",
+      "year": 2025,
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "condition": "used",
+      "price": 55888.0,
       "price_currency": "CAD"
     },
     {
@@ -622,28 +479,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Mazda Mazda3 Sport GX *ALLOY WHEELS*WIRELESS DEVICE CON*HTD STS*",
-      "vin": "JM1BPAKM4S1751478",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/f955c10e76f5.html",
-      "year": 2025,
-      "make": "Mazda",
-      "model": "Mazda3 Sport GX *ALLOY WHEELS*WIRELESS DEVICE CON*HTD STS*",
-      "condition": "used",
-      "price": 23888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Mercedes-Benz CLA Coupe CLA 250 *NAVI*PANOROOF*3D CAM*BLIND SPT*",
-      "vin": "W1K5J4HB8SN530390",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/11a6289a45fd.html",
-      "year": 2025,
-      "make": "Mercedes-Benz",
-      "model": "CLA",
-      "condition": "used",
-      "price": 42388.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 RAM 1500 Laramie",
       "vin": "1C6SRFJP0SN565844",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/72854b36c1ea.html",
@@ -689,17 +524,6 @@
     },
     {
       "name": "2025 Volkswagen Taos Comfortline *LANE KEEP*BLIND SPT*HTD SEATS*",
-      "vin": "3VVUC7B2XSM076116",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/a8cf43b30698.html",
-      "year": 2025,
-      "make": "Volkswagen",
-      "model": "Taos Comfortline *LANE KEEP*BLIND SPT*HTD SEATS*",
-      "condition": "used",
-      "price": 30888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Volkswagen Taos Comfortline *LANE KEEP*BLIND SPT*HTD SEATS*",
       "vin": "3VVUC7B24SM072806",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/d7d35c39277b.html",
       "year": 2025,
@@ -717,29 +541,18 @@
       "make": "Volkswagen",
       "model": "Taos Trendline *LANE KEEP*BLIND SPT*ACC*HTD STS**",
       "condition": "used",
-      "price": 25988.0,
+      "price": 25888.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Audi A3 Sedan Quattro*SUNROOF*BLIND SPT*HTD SEATS*WIRELESS CRG",
-      "vin": "WAUGUCGY4TA029593",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/201a1d89f34b.html",
-      "year": 2026,
-      "make": "Audi",
-      "model": "A3 Sedan Quattro*SUNROOF*BLIND SPT*HTD SEATS*WIRELESS CRG",
-      "condition": "used",
-      "price": 39688.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chrysler Grand Caravan SXT *DEMO*",
-      "vin": "2C4RC1ZG6TR227000",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/8a51813729c0.html",
+      "name": "2026 Chrysler Pacifica Limited S APPERANCE PKG, V. LEATHER",
+      "vin": "2C4RC1GG5TR177290",
+      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/f68e8190e0b6.html",
       "year": 2026,
       "make": "Chrysler",
-      "model": "Grand Caravan",
+      "model": "Pacifica",
       "condition": "used",
-      "price": 43888.0,
+      "price": 46888.0,
       "price_currency": "CAD"
     },
     {
@@ -763,28 +576,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Dodge Durango GT HEMI Plus *BLIND SPT*ACC*WIRELESS CHRG*PRK SENS",
-      "vin": "1C4SDJCT2TC168265",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/03f4aa6a576d.html",
-      "year": 2026,
-      "make": "Dodge",
-      "model": "Durango GT HEMI Plus *BLIND SPT*ACC*WIRELESS CHRG*PRK SENS",
-      "condition": "used",
-      "price": 56888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Dodge Durango GT Plus",
-      "vin": "1C4RDJDG5TC314304",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/8277e657a773.html",
-      "year": 2026,
-      "make": "Dodge",
-      "model": "Durango",
-      "condition": "used",
-      "price": 59999.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Dodge Durango GT Plus *DEMO*",
       "vin": "1C4RDJDG2TC314373",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/e08d3d31d8f5.html",
@@ -793,6 +584,50 @@
       "model": "Durango",
       "condition": "used",
       "price": 58700.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Dodge Durango GT HEMI Plus, V8, LEATHER, PWR SUNROOF",
+      "vin": "1C4SDJCT7TC166463",
+      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/27fa827fb65b.html",
+      "year": 2026,
+      "make": "Dodge",
+      "model": "Durango",
+      "condition": "used",
+      "price": 54888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Dodge Durango GT HEMI Plus, V8, LEATHER, PWR SUNROOF",
+      "vin": "1C4SDJCT4TC166503",
+      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/4ac5d2856066.html",
+      "year": 2026,
+      "make": "Dodge",
+      "model": "Durango",
+      "condition": "used",
+      "price": 55488.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Dodge Durango GT HEMI Plus, V8, LEATHER, PWR SUNROOF",
+      "vin": "1C4SDJCT2TC166483",
+      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/49d3ae59307e.html",
+      "year": 2026,
+      "make": "Dodge",
+      "model": "Durango",
+      "condition": "used",
+      "price": 53688.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Dodge Durango HEMI, BLACK TOP PKG",
+      "vin": "1C4SDJCT3TC166511",
+      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/c3962de541d5.html",
+      "year": 2026,
+      "make": "Dodge",
+      "model": "Durango",
+      "condition": "used",
+      "price": 54888.0,
       "price_currency": "CAD"
     },
     {
@@ -1584,7 +1419,7 @@
       "make": "Honda",
       "model": "CR-V Hybrid Touring Hybrid *ACC*BLIND SPT*WIRELESS CHRG*BOSE*",
       "condition": "used",
-      "price": 48988.0,
+      "price": 48388.0,
       "price_currency": "CAD"
     },
     {
@@ -1629,17 +1464,6 @@
       "model": "Venue Preferred *HTD SEATS*WIRELESS CHRG*KEYLESS ENTRY*",
       "condition": "used",
       "price": 22888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Jeep Cherokee Laredo *DEMO*",
-      "vin": "3C4PJMB26TT220557",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/1e1437c918b2.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Cherokee",
-      "condition": "used",
-      "price": 44888.0,
       "price_currency": "CAD"
     },
     {
@@ -1716,6 +1540,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Jeep Compass LEATHER HTD SEATS, PANO ROOF, NAV",
+      "vin": "3C4NJDCN3TT175450",
+      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/a7c2a79c7d75.html",
+      "year": 2026,
+      "make": "Jeep",
+      "model": "Compass",
+      "condition": "used",
+      "price": 34888.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Jeep Grand Cherokee 85th Anniversary",
       "vin": "1C4RJHAR4TC267452",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/4f963de288f3.html",
@@ -1738,39 +1573,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Jeep Wrangler Sahara *HTD SEATS*BLIND SPT*ACC*PARK SENSE*",
-      "vin": "1C4PJXEN6TW157543",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/fbafa2ae05e6.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Wrangler Sahara *HTD SEATS*BLIND SPT*ACC*PARK SENSE*",
-      "condition": "used",
-      "price": 48888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Jeep Wrangler Rubicon X *RECON PKG*ADAPT CRUISE*NAVI*BLIND SPT",
-      "vin": "1C4RJXFN8TW157552",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/e3f66b1c39cc.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Wrangler Rubicon X *RECON PKG*ADAPT CRUISE*NAVI*BLIND SPT",
-      "condition": "used",
-      "price": 65888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Jeep Wrangler Rubicon X *NAVI*ACC*LANE ASSIST*PROX ENTRY*",
-      "vin": "1C4RJXFNXTW157679",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/18d53e65f3ca.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Wrangler Rubicon X *NAVI*ACC*LANE ASSIST*PROX ENTRY*",
-      "condition": "used",
-      "price": 68488.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Jeep Wrangler Sahara",
       "vin": "1C4PJXEG1TW329320",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/08a5100a8b1d.html",
@@ -1790,6 +1592,39 @@
       "model": "Wrangler",
       "condition": "used",
       "price": 57690.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Jeep Wrangler Sahara, LEATHER, V6, TECH GROUP, SAFETY GRP",
+      "vin": "1C4PJXEG2TW192288",
+      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/7fba5f5b46a9.html",
+      "year": 2026,
+      "make": "Jeep",
+      "model": "Wrangler",
+      "condition": "used",
+      "price": 54888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Jeep Wrangler ***DEMO**** V6, 8 SPEED AUTO, HARD TOP",
+      "vin": "1C4PJXDG4TW273424",
+      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/4ba11b6c371a.html",
+      "year": 2026,
+      "make": "Jeep",
+      "model": "Wrangler ***DEMO**** V6, 8 SPEED AUTO, HARD TOP",
+      "condition": "used",
+      "price": 46999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Jeep Wrangler LEATHER, DUAL TOP, RECON PKG, 12.3\" SCREEN",
+      "vin": "1C4RJXFN0TW157674",
+      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/a488344fa67b.html",
+      "year": 2026,
+      "make": "Jeep",
+      "model": "Wrangler",
+      "condition": "used",
+      "price": 65888.0,
       "price_currency": "CAD"
     },
     {
@@ -2849,6 +2684,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Mercedes-Benz GLB LEATHER SEATS, SUNROOF, ACT. PANO ROOF",
+      "vin": "W1N4M4HB4TW470044",
+      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/aafe376195b1.html",
+      "year": 2026,
+      "make": "Mercedes-Benz",
+      "model": "GLB",
+      "condition": "used",
+      "price": 54888.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 RAM 1500 Sport *HTD SEATS*BRK ASSIST*DUAL ZN CLIM*",
       "vin": "1C6SRFVP2TN236042",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/e96a656a77ea.html",
@@ -2880,17 +2726,6 @@
       "condition": "used"
     },
     {
-      "name": "2026 RAM 1500 Sport *DEMO*",
-      "vin": "3C6SRFVP0T4156233",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/7c36d8833d26.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "used",
-      "price": 72888.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 RAM 1500 Sport *PANO ROOF*BLIND SPOT*LANE ASSIST*NAVI*",
       "vin": "1C6SRFVP5TN363495",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/f60e0599c9f5.html",
@@ -2902,14 +2737,47 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 RAM 2500 Rebel *ACC*NAVI*BLIND SPT*LANE KEEP*WIRELESS CHRG*",
-      "vin": "3C6UR5EJ8TG335925",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/f316d3998d58.html",
+      "name": "2026 RAM 1500 Limited *PANOROOF*ACC*RAMBOX*HUD*BRK ASSIST*",
+      "vin": "1C6SRFHP6TN274837",
+      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/dc5e9974feb3.html",
       "year": 2026,
       "make": "RAM",
-      "model": "2500 Rebel *ACC*NAVI*BLIND SPT*LANE KEEP*WIRELESS CHRG*",
+      "model": "1500 Limited *PANOROOF*ACC*RAMBOX*HUD*BRK ASSIST*",
       "condition": "used",
-      "price": 85388.0,
+      "price": 81888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 RAM 1500 **DEMO**** V6, BLACK EDITION",
+      "vin": "3C6RRFGG0T4173433",
+      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/b62cedf8d9a2.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "1500 **DEMO**** V6, BLACK EDITION",
+      "condition": "used",
+      "price": 53981.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 RAM 1500 ***DEMO**** V6, SPORT HOOD",
+      "vin": "1C6RRFCG2TN368610",
+      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/80232a37298f.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "1500 ***DEMO**** V6, SPORT HOOD",
+      "condition": "used",
+      "price": 50781.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 RAM 1500 ***DEMO**** V6, BLACK EDITION",
+      "vin": "3C6RRFGG6T4180483",
+      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/9b629376f5d3.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "1500 ***DEMO**** V6, BLACK EDITION",
+      "condition": "used",
+      "price": 53981.0,
       "price_currency": "CAD"
     },
     {
@@ -4409,14 +4277,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota RAV4 XLE",
-      "vin": "2T36CRAVXTW027173",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/a89a6bcaefe0.html",
+      "name": "2026 Volkswagen Atlas Cross Sport Comfortline *ACC*LANE KEEP*BLIND SPT*HTD STS*",
+      "vin": "1V2LC2CA5TC228016",
+      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/40eaf28037ab.html",
       "year": 2026,
-      "make": "Toyota",
-      "model": "RAV4",
+      "make": "Volkswagen",
+      "model": "Atlas Cross Sport Comfortline *ACC*LANE KEEP*BLIND SPT*HTD STS*",
       "condition": "used",
-      "price": 51888.0,
+      "price": 46388.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Volkswagen Atlas Cross Sport LEATHER, PANO ROOF",
+      "vin": "1V2FC2CA8TC230128",
+      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/50ba30abb65d.html",
+      "year": 2026,
+      "make": "Volkswagen",
+      "model": "Atlas Cross Sport",
+      "condition": "used",
+      "price": 56888.0,
       "price_currency": "CAD"
     },
     {
@@ -4431,17 +4310,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Volkswagen Taos Trendline *BLIND SPT*FRONT ASSIST*HTD SEATS*",
-      "vin": "3VV8C7B26TM011816",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/7658a6935936.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Taos Trendline *BLIND SPT*FRONT ASSIST*HTD SEATS*",
-      "condition": "used",
-      "price": 29388.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Volkswagen Tiguan Comfortline R-Line Black Edition *PANO ROOF*ACC*",
       "vin": "3VVGR7RM1TM054834",
       "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/76c1d1dc013a.html",
@@ -4450,17 +4318,6 @@
       "model": "Tiguan Comfortline R-Line Black Edition *PANO ROOF*ACC*",
       "condition": "used",
       "price": 39888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Volkswagen Tiguan Comfortline R-Line Black Edition *PANO ROOF*ACC*",
-      "vin": "3VVGR7RM0TM005236",
-      "url": "https://willyml1979-dotcom.github.io/go-auto-brampton-chrysler-mirror/used/d27f1a6ce0fa.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Tiguan Comfortline R-Line Black Edition *PANO ROOF*ACC*",
-      "condition": "used",
-      "price": 41188.0,
       "price_currency": "CAD"
     },
     {
