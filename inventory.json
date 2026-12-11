@@ -1,6 +1,6 @@
 {
   "dealership": "Go Auto Brampton Chrysler",
-  "generated_at": "2026-12-10T09:50:04",
+  "generated_at": "2026-12-11T02:14:47",
   "vehicle_count": 459,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -1342,7 +1342,7 @@
       "make": "Honda",
       "model": "CR-V LX *ADAPT CRUSIE*WIRELESS CHRG*HTD SEATS*BLIND SPT",
       "condition": "used",
-      "price": 36488.0,
+      "price": 35688.0,
       "price_currency": "CAD"
     },
     {
@@ -1353,7 +1353,7 @@
       "make": "Honda",
       "model": "CR-V Sport *SUNROOF*WIRELESS CHRG*ACC*BLIND SPT*",
       "condition": "used",
-      "price": 43388.0,
+      "price": 42188.0,
       "price_currency": "CAD"
     },
     {
@@ -2449,7 +2449,7 @@
       "make": "RAM",
       "model": "1500 Sport *HTD SEATS*BRK ASSIST*DUAL ZN CLIM*",
       "condition": "used",
-      "price": 66388.0,
+      "price": 65388.0,
       "price_currency": "CAD"
     },
     {
@@ -2480,7 +2480,7 @@
       "make": "RAM",
       "model": "1500 Sport *PANO ROOF*BLIND SPOT*LANE ASSIST*NAVI*",
       "condition": "used",
-      "price": 67988.0,
+      "price": 63288.0,
       "price_currency": "CAD"
     },
     {
@@ -3811,7 +3811,7 @@
       "make": "Toyota",
       "model": "Camry SE Upgrade Hybrid *SUNROOF*WIRELESS CHRG*ACC*",
       "condition": "used",
-      "price": 48188.0,
+      "price": 46888.0,
       "price_currency": "CAD"
     },
     {
